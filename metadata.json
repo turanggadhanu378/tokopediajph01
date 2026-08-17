@@ -1,0 +1,6 @@
+{
+  "name": "Tokopedia Mitra",
+  "description": "Portal kerja dan manajemen akun mitra Tokopedia sesuai alur login, pendaftaran, akun profil, dan tugas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
